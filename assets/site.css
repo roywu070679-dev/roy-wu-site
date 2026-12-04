@@ -558,3 +558,10 @@
   }
 
   main.subpage{padding-top:5.5rem}
+
+  /* ---- videos ---- */
+  .video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:1.6rem;margin-top:2.4rem}
+  .video-item{border:1px solid rgba(242,241,236,.12);border-radius:3px;overflow:hidden;background:var(--paper-2)}
+  .video-item iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+  .video-more{margin-top:2.2rem}
+  @media(max-width:640px){.video-grid{grid-template-columns:1fr}}

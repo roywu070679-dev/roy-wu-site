@@ -2,7 +2,7 @@
 (function(){
   "use strict";
 
-  var PAGES = {home:'index.html',gallery:'index.html',news:'news.html',about:'about.html',framework:'framework.html',expertise:'expertise.html',curation:'curation.html',events:'events.html',reports:'reports.html',pubs:'pubs.html',roles:'roles.html',speaking:'speaking.html',contact:'contact.html'};
+  var PAGES = {home:'index.html',gallery:'index.html',news:'news.html',about:'about.html',framework:'framework.html',expertise:'expertise.html',curation:'curation.html',events:'events.html',reports:'reports.html',pubs:'pubs.html',roles:'roles.html',speaking:'speaking.html',videos:'videos.html',contact:'contact.html'};
 
   var $  = function(sel, ctx){ return (ctx||document).querySelector(sel); };
   var $$ = function(sel, ctx){ return Array.prototype.slice.call((ctx||document).querySelectorAll(sel)); };
