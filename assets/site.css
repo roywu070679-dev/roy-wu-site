@@ -34,7 +34,7 @@
   header{position:fixed;inset:0 0 auto 0;z-index:100;padding:1.6rem 0;transition:padding .4s,background .4s,box-shadow .4s;
     background:linear-gradient(to bottom, rgba(250,248,241,.92) 40%, rgba(250,248,241,0))}
   header.scrolled{padding:.95rem 0;background:rgba(250,248,241,.9);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line-2)}
-  .nav-inner{max-width:none;margin:0;padding:0 1.6rem;display:flex;align-items:center;justify-content:space-between;gap:2rem}
+  .nav-inner{max-width:none;margin:0;padding:0 1.6rem;display:flex;align-items:center;justify-content:center;gap:2.2rem}
   .brand{display:flex;align-items:center;gap:.55rem;cursor:pointer;white-space:nowrap}
   .brand-logo{height:34px;width:auto;display:block;margin-right:.15rem}
   .brand .zh{font-family:var(--serif);font-weight:600;font-size:1.14rem;letter-spacing:.06em;white-space:nowrap}
@@ -54,7 +54,7 @@
   nav a:hover::after{width:100%}
   nav a.active{color:var(--ink);font-weight:500}
   nav a.active::after{width:100%}
-  .nav-right{display:flex;align-items:center;gap:1.1rem;min-width:0;flex:1;justify-content:flex-end}
+  .nav-right{display:flex;align-items:center;gap:1.1rem;min-width:0;justify-content:flex-end}
   .nav-right nav{min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
   .nav-right nav::-webkit-scrollbar{display:none}
   .lang-pick{display:inline-flex;align-items:center;border:1px solid var(--line);
