@@ -40,7 +40,9 @@
   .brand .zh{font-family:var(--serif);font-weight:600;font-size:1.14rem;letter-spacing:.06em;white-space:nowrap}
   .brand .zh em{font-style:normal;font-weight:400;font-size:.72em;color:var(--pine);margin-left:.28rem;letter-spacing:.06em}
   .brand .en{font-family:var(--lat);font-style:normal;font-size:.84rem;color:var(--moss);white-space:nowrap}
-  nav ul{list-style:none;display:flex;gap:1.35rem;align-items:center;flex-wrap:nowrap}
+  nav ul{list-style:none;display:flex;gap:1.35rem;align-items:center;flex-wrap:wrap;justify-content:flex-end;row-gap:.3rem}
+  .lang-ja nav ul,.lang-ko nav ul{gap:1rem}
+  .lang-ja nav a,.lang-ko nav a{font-size:.76rem}
   nav a{font-size:.83rem;font-weight:400;color:var(--moss);position:relative;transition:color .25s;cursor:pointer;white-space:nowrap}
   nav a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:1px;background:var(--brass);transition:width .3s}
   nav a:hover{color:var(--ink)}
