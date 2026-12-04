@@ -39,7 +39,7 @@
   .brand-logo{height:34px;width:auto;display:block;margin-right:.15rem}
   .brand .zh{font-family:var(--serif);font-weight:600;font-size:1.14rem;letter-spacing:.06em;white-space:nowrap}
   .brand .zh em{font-style:normal;font-weight:400;font-size:.72em;color:var(--pine);margin-left:.28rem;letter-spacing:.06em}
-  .brand .en{font-family:var(--lat);font-style:italic;font-size:.84rem;color:var(--moss);white-space:nowrap}
+  .brand .en{font-family:var(--lat);font-style:normal;font-size:.84rem;color:var(--moss);white-space:nowrap}
   nav ul{list-style:none;display:flex;gap:1.35rem;align-items:center;flex-wrap:nowrap}
   nav a{font-size:.83rem;font-weight:400;color:var(--moss);position:relative;transition:color .25s;cursor:pointer;white-space:nowrap}
   nav a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:1px;background:var(--brass);transition:width .3s}
@@ -90,7 +90,7 @@
     opacity:0;animation:rise 1s ease .34s forwards}
   .hero h1 .deg{font-family:var(--serif);font-weight:400;font-size:.42em;color:var(--pine);
     margin-left:.5rem;letter-spacing:.08em;vertical-align:.28em}
-  .hero h1 .en{display:block;font-family:var(--lat);font-style:italic;font-weight:400;font-size:clamp(1rem,1.6vw,1.35rem);
+  .hero h1 .en{display:block;font-family:var(--lat);font-style:normal;font-weight:400;font-size:clamp(1rem,1.6vw,1.35rem);
     color:var(--moss);letter-spacing:.04em;margin-top:.9rem;white-space:nowrap}
   .hero-roles{font-family:var(--serif);font-weight:300;font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.75;color:var(--ink);
     max-width:33ch;margin:2.4rem 0 2.8rem;opacity:0;animation:rise 1s ease .54s forwards}
