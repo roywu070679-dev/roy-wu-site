@@ -211,9 +211,9 @@
   /* ---- sustainability reports responsive ---- */
   /* ---- news ---- */
   .news{background:var(--paper-2)}
-  .news-list{margin-top:2.5rem;border-top:1px solid var(--line)}
+  .news-list{margin-top:2.5rem}
   .news-row{display:grid;grid-template-columns:110px 1fr auto;gap:2rem;align-items:baseline;
-    padding:1.9rem 0;border-bottom:1px solid var(--line);transition:padding-left .35s}
+    padding:1.9rem 0;transition:padding-left .35s}
   .news-row:hover{padding-left:1rem}
   .news-date{font-family:var(--lat);font-style:italic;font-size:1rem;color:var(--brass-deep);white-space:nowrap}
   .news-title{font-family:var(--serif);font-weight:500;font-size:1.12rem;line-height:1.5;color:var(--ink)}
